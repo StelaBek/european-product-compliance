@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T01:56:23.980364+00:00",
+  "generated_at": "2026-12-03T06:51:17.979634+00:00",
   "sources": [
     {
       "id": 1,
@@ -10,8 +10,8 @@
       "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=165",
       "official_domain": "eur-lex.europa.eu",
       "enabled": 1,
-      "checked_at": "2026-12-02T01:56:06.633732+00:00",
-      "last_ok_at": "2026-12-02T01:56:06.633732+00:00",
+      "checked_at": "2026-12-03T06:51:00.790004+00:00",
+      "last_ok_at": "2026-12-03T06:51:00.790004+00:00",
       "last_error": "",
       "last_items": 2
     },
@@ -23,7 +23,7 @@
       "url": "https://www.gesetze-im-internet.de/aktuDienst-rss-feed.xml",
       "official_domain": "gesetze-im-internet.de",
       "enabled": 1,
-      "checked_at": "2026-12-02T01:56:23.737361+00:00",
+      "checked_at": "2026-12-03T06:51:17.855284+00:00",
       "last_ok_at": "2026-11-27T16:42:36.218329+00:00",
       "last_error": "HTTPSConnectionPool(host='www.gesetze-im-internet.de', port=443): Max retries exceeded with url: /aktuDienst-rss-feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gesetze-im-internet.",
       "last_items": 0
@@ -36,13 +36,59 @@
       "url": "https://www.legislation.gov.uk/new/data.feed",
       "official_domain": "legislation.gov.uk",
       "enabled": 1,
-      "checked_at": "2026-12-02T01:56:23.977364+00:00",
-      "last_ok_at": "2026-12-02T01:56:23.977364+00:00",
+      "checked_at": "2026-12-03T06:51:17.977306+00:00",
+      "last_ok_at": "2026-12-03T06:51:17.977306+00:00",
       "last_error": "",
       "last_items": 0
     }
   ],
   "findings": [
+    {
+      "id": "de736fda9db7324e008e2658",
+      "source_id": 1,
+      "title": "OJ:L_202602583: UN Regulation No. 10 – Uniform provisions concerning the approval of vehicles with regard to electromagnetic compatibility [2026/2583]",
+      "country": "European Union",
+      "document_url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602583",
+      "evidence_url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602583",
+      "legal_reference": null,
+      "published_at": "2026-12-03",
+      "first_seen": "2026-12-03T06:50:58.026748+00:00",
+      "last_seen": "2026-12-03T06:50:58.026748+00:00",
+      "text_excerpt": "The official feed supplied a title but no explanatory text.",
+      "categories": [
+        "Electrical & lighting"
+      ],
+      "topics": [],
+      "summary": "Official source entry: OJ:L_202602583: UN Regulation No. 10 – Uniform provisions concerning the approval of vehicles with regard to electromagnetic compatibility [2026/2583]. The feed does not explain the legal change.",
+      "business_action": "Open the exact source document; confirm what changed, which products and economic operators are affected, and the effective date before taking compliance action.",
+      "verification": "Retrieval incomplete — human review required",
+      "review_status": "Needs review",
+      "notes": "",
+      "source_name": "EUR-Lex — Official Journal L acts"
+    },
+    {
+      "id": "c0fca6bd1ddfd939d14f8a52",
+      "source_id": 1,
+      "title": "OJ:L_202602595: Regulation No. 48 of the Economic Commission for Europe of the United Nations (UNECE) - Uniform provisions concerning the approval of vehicles with regard to the installation of lighting and light-signalling devices [2026/2595]",
+      "country": "European Union",
+      "document_url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602595",
+      "evidence_url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602595",
+      "legal_reference": null,
+      "published_at": "2026-12-03",
+      "first_seen": "2026-12-03T06:50:58.229189+00:00",
+      "last_seen": "2026-12-03T06:50:58.229189+00:00",
+      "text_excerpt": "The official feed supplied a title but no explanatory text.",
+      "categories": [
+        "Electrical & lighting"
+      ],
+      "topics": [],
+      "summary": "Official source entry: OJ:L_202602595: Regulation No. 48 of the Economic Commission for Europe of the United Nations (UNECE) - Uniform provisions concerning the approval of vehicles with regard to the installation of lighting and light-signalling devices [2026/2595]. The feed does not explain the legal change.",
+      "business_action": "Open the exact source document; confirm what changed, which products and economic operators are affected, and the effective date before taking compliance action.",
+      "verification": "Retrieval incomplete — human review required",
+      "review_status": "Needs review",
+      "notes": "",
+      "source_name": "EUR-Lex — Official Journal L acts"
+    },
     {
       "id": "2379ca18d2501b1e282f1d61",
       "source_id": 1,
@@ -317,7 +363,7 @@
     {
       "id": 3,
       "source_id": 2,
-      "scanned_at": "2026-12-02T01:56:23.977364+00:00",
+      "scanned_at": "2026-12-03T06:51:17.977306+00:00",
       "result": "ok",
       "items": 0,
       "error": "",
@@ -326,7 +372,7 @@
     {
       "id": 2,
       "source_id": 3,
-      "scanned_at": "2026-12-02T01:56:23.737361+00:00",
+      "scanned_at": "2026-12-03T06:51:17.855284+00:00",
       "result": "failed",
       "items": 0,
       "error": "HTTPSConnectionPool(host='www.gesetze-im-internet.de', port=443): Max retries exceeded with url: /aktuDienst-rss-feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gesetze-im-internet.",
@@ -335,7 +381,7 @@
     {
       "id": 1,
       "source_id": 1,
-      "scanned_at": "2026-12-02T01:56:06.633732+00:00",
+      "scanned_at": "2026-12-03T06:51:00.790004+00:00",
       "result": "ok",
       "items": 2,
       "error": "",
