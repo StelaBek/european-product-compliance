@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T14:53:10.520931+00:00",
+  "generated_at": "2026-12-05T15:28:42.721931+00:00",
   "sources": [
     {
       "id": 1,
@@ -10,8 +10,8 @@
       "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=165",
       "official_domain": "eur-lex.europa.eu",
       "enabled": 1,
-      "checked_at": "2026-12-04T14:37:50.799924+00:00",
-      "last_ok_at": "2026-12-04T14:37:50.799924+00:00",
+      "checked_at": "2026-12-05T15:28:25.041305+00:00",
+      "last_ok_at": "2026-12-05T15:28:25.041305+00:00",
       "last_error": "",
       "last_items": 4
     },
@@ -23,9 +23,9 @@
       "url": "https://www.gesetze-im-internet.de/aktuDienst-rss-feed.xml",
       "official_domain": "gesetze-im-internet.de",
       "enabled": 1,
-      "checked_at": "2026-12-04T14:53:10.466498+00:00",
+      "checked_at": "2026-12-05T15:28:42.499488+00:00",
       "last_ok_at": "2026-12-04T14:53:10.466498+00:00",
-      "last_error": "",
+      "last_error": "HTTPSConnectionPool(host='www.gesetze-im-internet.de', port=443): Max retries exceeded with url: /aktuDienst-rss-feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gesetze-im-internet.",
       "last_items": 0
     },
     {
@@ -36,8 +36,8 @@
       "url": "https://www.legislation.gov.uk/new/data.feed",
       "official_domain": "legislation.gov.uk",
       "enabled": 1,
-      "checked_at": "2026-12-04T14:53:10.519028+00:00",
-      "last_ok_at": "2026-12-04T14:53:10.519028+00:00",
+      "checked_at": "2026-12-05T15:28:42.719161+00:00",
+      "last_ok_at": "2026-12-05T15:28:42.719161+00:00",
       "last_error": "",
       "last_items": 0
     }
@@ -53,8 +53,8 @@
       "legal_reference": "Regulation (EU) 2018/858",
       "published_at": "2026-12-04",
       "first_seen": "2026-12-04T14:37:49.317855+00:00",
-      "last_seen": "2026-12-04T14:37:49.317855+00:00",
-      "text_excerpt": "The official feed supplied a title but no explanatory text.",
+      "last_seen": "2026-12-05T15:27:28.394485+00:00",
+      "text_excerpt": "Regulation - 2026/91037 - EN - EUR-Lex × Skip to main content EUR-Lex Access to European Union law This document is an excerpt from the EUR-Lex website You are here EUROPA EUR-Lex home Regulation - 2026/91037 - EN - EUR-Lex Help Print Menu Quick search Use quotation marks to search for an \"exact phrase\". Append an asterisk ( * ) to a search term to find variations of it (transp * , 32019R * ). Use a question mark ( ? ) instead of a single character in your search term to find variations of it (ca ? e finds case, cane, care). Search tips Need mo",
       "categories": [
         "General product safety"
       ],
@@ -63,7 +63,7 @@
       ],
       "summary": "Official source entry: CELEX:32018R0858R(10): Corrigendum to Regulation (EU) 2018/858 of the European Parliament and of the Council of 30 May 2018 on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles, amending Regulations (EC) No 715/2007 and (EC) No 595/2009 and repealing Directive 2007/46/EC (OJ L 151, 14.6.2018). The feed does not explain the legal change.",
       "business_action": "Open the exact source document; confirm what changed, which products and economic operators are affected, and the effective date before taking compliance action.",
-      "verification": "Retrieval incomplete — human review required",
+      "verification": "Document retrieved — human review required",
       "review_status": "Needs review",
       "notes": "",
       "source_name": "EUR-Lex — Official Journal L acts"
@@ -78,8 +78,8 @@
       "legal_reference": "Decision (EU) 2026/2003",
       "published_at": "2026-12-04",
       "first_seen": "2026-12-04T14:37:49.466106+00:00",
-      "last_seen": "2026-12-04T14:37:49.466106+00:00",
-      "text_excerpt": "The official feed supplied a title but no explanatory text.",
+      "last_seen": "2026-12-05T15:27:33.052545+00:00",
+      "text_excerpt": "EUR-Lex - 32026D2003R(01) - EN - EUR-Lex × Skip to main content EUR-Lex Access to European Union law This document is an excerpt from the EUR-Lex website You are here EUROPA EUR-Lex home EUR-Lex - 32026D2003R(01) - EN Help Print Menu Quick search Use quotation marks to search for an \"exact phrase\". Append an asterisk ( * ) to a search term to find variations of it (transp * , 32019R * ). Use a question mark ( ? ) instead of a single character in your search term to find variations of it (ca ? e finds case, cane, care). Search tips Need more sea",
       "categories": [
         "Electrical & lighting",
         "Electronics & connected"
@@ -89,7 +89,7 @@
       ],
       "summary": "Official source entry: CELEX:32026D2003R(01): Corrigendum to Commission Implementing Decision (EU) 2026/2003 of 4 September 2026 amending Implementing Decision (EU) 2022/2191 as regards harmonised standards for radiodetermination equipment for location tracking applications, cellular communication base station, ultra-wide band devices, material sensing devices, fixed radio systems, tank level probing radar equipment, amplifiers, active antennas, air traffic control sensors, and other radio equipment, and correcting Im. The feed does not explain the legal change.",
       "business_action": "Open the exact source document; confirm what changed, which products and economic operators are affected, and the effective date before taking compliance action.",
-      "verification": "Retrieval incomplete — human review required",
+      "verification": "Document retrieved — human review required",
       "review_status": "Needs review",
       "notes": "",
       "source_name": "EUR-Lex — Official Journal L acts"
@@ -150,15 +150,15 @@
       "legal_reference": "CELEX:42026X2583",
       "published_at": "2026-12-03",
       "first_seen": "2026-12-04T14:37:49.821855+00:00",
-      "last_seen": "2026-12-04T14:37:49.821855+00:00",
-      "text_excerpt": "The official feed supplied a title but no explanatory text.",
+      "last_seen": "2026-12-05T15:27:48.332598+00:00",
+      "text_excerpt": "EUR-Lex - 42026X2583 - EN - EUR-Lex × Skip to main content EUR-Lex Access to European Union law This document is an excerpt from the EUR-Lex website You are here EUROPA EUR-Lex home EUR-Lex - 42026X2583 - EN Help Print Menu Quick search Use quotation marks to search for an \"exact phrase\". Append an asterisk ( * ) to a search term to find variations of it (transp * , 32019R * ). Use a question mark ( ? ) instead of a single character in your search term to find variations of it (ca ? e finds case, cane, care). Search tips Need more search option",
       "categories": [
         "Electrical & lighting"
       ],
       "topics": [],
       "summary": "Official source entry: CELEX:42026X2583: UN Regulation No. 10 – Uniform provisions concerning the approval of vehicles with regard to electromagnetic compatibility [2026/2583]. The feed does not explain the legal change.",
       "business_action": "Open the exact source document; confirm what changed, which products and economic operators are affected, and the effective date before taking compliance action.",
-      "verification": "Retrieval incomplete — human review required",
+      "verification": "Document retrieved — human review required",
       "review_status": "Needs review",
       "notes": "",
       "source_name": "EUR-Lex — Official Journal L acts"
@@ -173,15 +173,15 @@
       "legal_reference": "CELEX:42026X2595",
       "published_at": "2026-12-03",
       "first_seen": "2026-12-04T14:37:49.942957+00:00",
-      "last_seen": "2026-12-04T14:37:49.942957+00:00",
-      "text_excerpt": "The official feed supplied a title but no explanatory text.",
+      "last_seen": "2026-12-05T15:27:53.628527+00:00",
+      "text_excerpt": "EUR-Lex - 42026X2595 - EN - EUR-Lex × Skip to main content EUR-Lex Access to European Union law This document is an excerpt from the EUR-Lex website You are here EUROPA EUR-Lex home EUR-Lex - 42026X2595 - EN Help Print Menu Quick search Use quotation marks to search for an \"exact phrase\". Append an asterisk ( * ) to a search term to find variations of it (transp * , 32019R * ). Use a question mark ( ? ) instead of a single character in your search term to find variations of it (ca ? e finds case, cane, care). Search tips Need more search option",
       "categories": [
         "Electrical & lighting"
       ],
       "topics": [],
       "summary": "Official source entry: CELEX:42026X2595: Regulation No. 48 of the Economic Commission for Europe of the United Nations (UNECE) - Uniform provisions concerning the approval of vehicles with regard to the installation of lighting and light-signalling devices [2026/2595]. The feed does not explain the legal change.",
       "business_action": "Open the exact source document; confirm what changed, which products and economic operators are affected, and the effective date before taking compliance action.",
-      "verification": "Retrieval incomplete — human review required",
+      "verification": "Document retrieved — human review required",
       "review_status": "Needs review",
       "notes": "",
       "source_name": "EUR-Lex — Official Journal L acts"
@@ -460,7 +460,7 @@
     {
       "id": 3,
       "source_id": 2,
-      "scanned_at": "2026-12-04T14:53:10.519028+00:00",
+      "scanned_at": "2026-12-05T15:28:42.719161+00:00",
       "result": "ok",
       "items": 0,
       "error": "",
@@ -469,16 +469,16 @@
     {
       "id": 2,
       "source_id": 3,
-      "scanned_at": "2026-12-04T14:53:10.466498+00:00",
-      "result": "ok",
+      "scanned_at": "2026-12-05T15:28:42.499488+00:00",
+      "result": "failed",
       "items": 0,
-      "error": "",
+      "error": "HTTPSConnectionPool(host='www.gesetze-im-internet.de', port=443): Max retries exceeded with url: /aktuDienst-rss-feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gesetze-im-internet.",
       "source_name": "Germany — Federal legislation updates"
     },
     {
       "id": 1,
       "source_id": 1,
-      "scanned_at": "2026-12-04T14:37:50.799924+00:00",
+      "scanned_at": "2026-12-05T15:28:25.041305+00:00",
       "result": "ok",
       "items": 4,
       "error": "",
