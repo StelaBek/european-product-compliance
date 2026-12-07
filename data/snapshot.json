@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T15:30:44.421986+00:00",
+  "generated_at": "2026-12-07T18:58:14.531469+00:00",
   "sources": [
     {
       "id": 1,
@@ -10,8 +10,8 @@
       "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=165",
       "official_domain": "eur-lex.europa.eu",
       "enabled": 1,
-      "checked_at": "2026-12-06T15:30:27.409431+00:00",
-      "last_ok_at": "2026-12-06T15:30:27.409431+00:00",
+      "checked_at": "2026-12-07T18:57:57.330921+00:00",
+      "last_ok_at": "2026-12-07T18:57:57.330921+00:00",
       "last_error": "",
       "last_items": 4
     },
@@ -23,7 +23,7 @@
       "url": "https://www.gesetze-im-internet.de/aktuDienst-rss-feed.xml",
       "official_domain": "gesetze-im-internet.de",
       "enabled": 1,
-      "checked_at": "2026-12-06T15:30:44.329433+00:00",
+      "checked_at": "2026-12-07T18:58:14.415613+00:00",
       "last_ok_at": "2026-12-04T14:53:10.466498+00:00",
       "last_error": "HTTPSConnectionPool(host='www.gesetze-im-internet.de', port=443): Max retries exceeded with url: /aktuDienst-rss-feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gesetze-im-internet.",
       "last_items": 0
@@ -36,8 +36,8 @@
       "url": "https://www.legislation.gov.uk/new/data.feed",
       "official_domain": "legislation.gov.uk",
       "enabled": 1,
-      "checked_at": "2026-12-06T15:30:44.419419+00:00",
-      "last_ok_at": "2026-12-06T15:30:44.419419+00:00",
+      "checked_at": "2026-12-07T18:58:14.528908+00:00",
+      "last_ok_at": "2026-12-07T18:58:14.528908+00:00",
       "last_error": "",
       "last_items": 0
     }
@@ -53,7 +53,7 @@
       "legal_reference": "Regulation (EU) 2018/858",
       "published_at": "2026-12-04",
       "first_seen": "2026-12-04T14:37:49.317855+00:00",
-      "last_seen": "2026-12-06T15:30:07.010472+00:00",
+      "last_seen": "2026-12-07T18:57:32.309973+00:00",
       "text_excerpt": "Regulation - 2026/91037 - EN - EUR-Lex × Skip to main content EUR-Lex Access to European Union law This document is an excerpt from the EUR-Lex website You are here EUROPA EUR-Lex home Regulation - 2026/91037 - EN - EUR-Lex Help Print Menu Quick search Use quotation marks to search for an \"exact phrase\". Append an asterisk ( * ) to a search term to find variations of it (transp * , 32019R * ). Use a question mark ( ? ) instead of a single character in your search term to find variations of it (ca ? e finds case, cane, care). Search tips Need mo",
       "categories": [
         "General product safety"
@@ -78,7 +78,7 @@
       "legal_reference": "Decision (EU) 2026/2003",
       "published_at": "2026-12-04",
       "first_seen": "2026-12-04T14:37:49.466106+00:00",
-      "last_seen": "2026-12-06T15:30:12.504597+00:00",
+      "last_seen": "2026-12-07T18:57:40.040296+00:00",
       "text_excerpt": "EUR-Lex - 32026D2003R(01) - EN - EUR-Lex × Skip to main content EUR-Lex Access to European Union law This document is an excerpt from the EUR-Lex website You are here EUROPA EUR-Lex home EUR-Lex - 32026D2003R(01) - EN Help Print Menu Quick search Use quotation marks to search for an \"exact phrase\". Append an asterisk ( * ) to a search term to find variations of it (transp * , 32019R * ). Use a question mark ( ? ) instead of a single character in your search term to find variations of it (ca ? e finds case, cane, care). Search tips Need more sea",
       "categories": [
         "Electrical & lighting",
@@ -150,15 +150,15 @@
       "legal_reference": "CELEX:42026X2583",
       "published_at": "2026-12-03",
       "first_seen": "2026-12-04T14:37:49.821855+00:00",
-      "last_seen": "2026-12-06T15:30:26.562834+00:00",
-      "text_excerpt": "The official feed supplied a title but no explanatory text.",
+      "last_seen": "2026-12-07T18:57:53.544151+00:00",
+      "text_excerpt": "EUR-Lex - 42026X2583 - EN - EUR-Lex × Skip to main content EUR-Lex Access to European Union law This document is an excerpt from the EUR-Lex website You are here EUROPA EUR-Lex home EUR-Lex - 42026X2583 - EN Help Print Menu Quick search Use quotation marks to search for an \"exact phrase\". Append an asterisk ( * ) to a search term to find variations of it (transp * , 32019R * ). Use a question mark ( ? ) instead of a single character in your search term to find variations of it (ca ? e finds case, cane, care). Search tips Need more search option",
       "categories": [
         "Electrical & lighting"
       ],
       "topics": [],
       "summary": "Official source entry: CELEX:42026X2583: UN Regulation No. 10 – Uniform provisions concerning the approval of vehicles with regard to electromagnetic compatibility [2026/2583]. The feed does not explain the legal change.",
       "business_action": "Open the exact source document; confirm what changed, which products and economic operators are affected, and the effective date before taking compliance action.",
-      "verification": "Retrieval incomplete — human review required",
+      "verification": "Document retrieved — human review required",
       "review_status": "Needs review",
       "notes": "",
       "source_name": "EUR-Lex — Official Journal L acts"
@@ -173,7 +173,7 @@
       "legal_reference": "CELEX:42026X2595",
       "published_at": "2026-12-03",
       "first_seen": "2026-12-04T14:37:49.942957+00:00",
-      "last_seen": "2026-12-06T15:30:26.645489+00:00",
+      "last_seen": "2026-12-07T18:57:56.327249+00:00",
       "text_excerpt": "The official feed supplied a title but no explanatory text.",
       "categories": [
         "Electrical & lighting"
@@ -460,7 +460,7 @@
     {
       "id": 3,
       "source_id": 2,
-      "scanned_at": "2026-12-06T15:30:44.419419+00:00",
+      "scanned_at": "2026-12-07T18:58:14.528908+00:00",
       "result": "ok",
       "items": 0,
       "error": "",
@@ -469,7 +469,7 @@
     {
       "id": 2,
       "source_id": 3,
-      "scanned_at": "2026-12-06T15:30:44.329433+00:00",
+      "scanned_at": "2026-12-07T18:58:14.415613+00:00",
       "result": "failed",
       "items": 0,
       "error": "HTTPSConnectionPool(host='www.gesetze-im-internet.de', port=443): Max retries exceeded with url: /aktuDienst-rss-feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gesetze-im-internet.",
@@ -478,7 +478,7 @@
     {
       "id": 1,
       "source_id": 1,
-      "scanned_at": "2026-12-06T15:30:27.409431+00:00",
+      "scanned_at": "2026-12-07T18:57:57.330921+00:00",
       "result": "ok",
       "items": 4,
       "error": "",
