@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T20:28:34.134963+00:00",
+  "generated_at": "2026-12-10T22:18:48.061308+00:00",
   "sources": [
     {
       "id": 1,
@@ -10,10 +10,10 @@
       "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=165",
       "official_domain": "eur-lex.europa.eu",
       "enabled": 1,
-      "checked_at": "2026-12-09T20:28:16.827317+00:00",
-      "last_ok_at": "2026-12-09T20:28:16.827317+00:00",
+      "checked_at": "2026-12-10T22:18:30.681021+00:00",
+      "last_ok_at": "2026-12-10T22:18:30.681021+00:00",
       "last_error": "",
-      "last_items": 3
+      "last_items": 2
     },
     {
       "id": 3,
@@ -23,7 +23,7 @@
       "url": "https://www.gesetze-im-internet.de/aktuDienst-rss-feed.xml",
       "official_domain": "gesetze-im-internet.de",
       "enabled": 1,
-      "checked_at": "2026-12-09T20:28:33.990101+00:00",
+      "checked_at": "2026-12-10T22:18:47.976176+00:00",
       "last_ok_at": "2026-12-04T14:53:10.466498+00:00",
       "last_error": "HTTPSConnectionPool(host='www.gesetze-im-internet.de', port=443): Max retries exceeded with url: /aktuDienst-rss-feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gesetze-im-internet.",
       "last_items": 0
@@ -36,8 +36,8 @@
       "url": "https://www.legislation.gov.uk/new/data.feed",
       "official_domain": "legislation.gov.uk",
       "enabled": 1,
-      "checked_at": "2026-12-09T20:28:34.131948+00:00",
-      "last_ok_at": "2026-12-09T20:28:34.131948+00:00",
+      "checked_at": "2026-12-10T22:18:48.058744+00:00",
+      "last_ok_at": "2026-12-10T22:18:48.058744+00:00",
       "last_error": "",
       "last_items": 0
     }
@@ -53,7 +53,7 @@
       "legal_reference": "Regulation (EU) 2018/858",
       "published_at": "2026-12-04",
       "first_seen": "2026-12-04T14:37:49.317855+00:00",
-      "last_seen": "2026-12-09T20:28:15.812592+00:00",
+      "last_seen": "2026-12-10T22:18:30.448478+00:00",
       "text_excerpt": "The official feed supplied a title but no explanatory text.",
       "categories": [
         "General product safety"
@@ -78,7 +78,7 @@
       "legal_reference": "Decision (EU) 2026/2003",
       "published_at": "2026-12-04",
       "first_seen": "2026-12-04T14:37:49.466106+00:00",
-      "last_seen": "2026-12-09T20:28:16.100162+00:00",
+      "last_seen": "2026-12-10T22:18:30.563264+00:00",
       "text_excerpt": "The official feed supplied a title but no explanatory text.",
       "categories": [
         "Electrical & lighting",
@@ -460,7 +460,7 @@
     {
       "id": 3,
       "source_id": 2,
-      "scanned_at": "2026-12-09T20:28:34.131948+00:00",
+      "scanned_at": "2026-12-10T22:18:48.058744+00:00",
       "result": "ok",
       "items": 0,
       "error": "",
@@ -469,7 +469,7 @@
     {
       "id": 2,
       "source_id": 3,
-      "scanned_at": "2026-12-09T20:28:33.990101+00:00",
+      "scanned_at": "2026-12-10T22:18:47.976176+00:00",
       "result": "failed",
       "items": 0,
       "error": "HTTPSConnectionPool(host='www.gesetze-im-internet.de', port=443): Max retries exceeded with url: /aktuDienst-rss-feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gesetze-im-internet.",
@@ -478,9 +478,9 @@
     {
       "id": 1,
       "source_id": 1,
-      "scanned_at": "2026-12-09T20:28:16.827317+00:00",
+      "scanned_at": "2026-12-10T22:18:30.681021+00:00",
       "result": "ok",
-      "items": 3,
+      "items": 2,
       "error": "",
       "source_name": "EUR-Lex — Official Journal L acts"
     }
