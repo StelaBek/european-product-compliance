@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T22:18:48.061308+00:00",
+  "generated_at": "2026-12-11T23:12:50.357795+00:00",
   "sources": [
     {
       "id": 1,
@@ -10,8 +10,8 @@
       "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=165",
       "official_domain": "eur-lex.europa.eu",
       "enabled": 1,
-      "checked_at": "2026-12-10T22:18:30.681021+00:00",
-      "last_ok_at": "2026-12-10T22:18:30.681021+00:00",
+      "checked_at": "2026-12-11T23:12:33.631184+00:00",
+      "last_ok_at": "2026-12-11T23:12:33.631184+00:00",
       "last_error": "",
       "last_items": 2
     },
@@ -23,7 +23,7 @@
       "url": "https://www.gesetze-im-internet.de/aktuDienst-rss-feed.xml",
       "official_domain": "gesetze-im-internet.de",
       "enabled": 1,
-      "checked_at": "2026-12-10T22:18:47.976176+00:00",
+      "checked_at": "2026-12-11T23:12:50.251307+00:00",
       "last_ok_at": "2026-12-04T14:53:10.466498+00:00",
       "last_error": "HTTPSConnectionPool(host='www.gesetze-im-internet.de', port=443): Max retries exceeded with url: /aktuDienst-rss-feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gesetze-im-internet.",
       "last_items": 0
@@ -36,13 +36,61 @@
       "url": "https://www.legislation.gov.uk/new/data.feed",
       "official_domain": "legislation.gov.uk",
       "enabled": 1,
-      "checked_at": "2026-12-10T22:18:48.058744+00:00",
-      "last_ok_at": "2026-12-10T22:18:48.058744+00:00",
+      "checked_at": "2026-12-11T23:12:50.354766+00:00",
+      "last_ok_at": "2026-12-11T23:12:50.354766+00:00",
       "last_error": "",
       "last_items": 0
     }
   ],
   "findings": [
+    {
+      "id": "8e40a4aaaad9348df3542b1d",
+      "source_id": 1,
+      "title": "CELEX:32026R2739: Commission Implementing Regulation (EU) 2026/2739 of 10 December 2026 amending Implementing Regulation (EU) 2024/2746 laying down rules for the application of Council Regulation (EC) No 1217/2009 setting up the Farm Sustainability Data Network and repealing Commission Implementing Regulation (EU) 2015/220",
+      "country": "European Union",
+      "document_url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2739",
+      "evidence_url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2739",
+      "legal_reference": "CELEX:32026R2739",
+      "published_at": "2026-12-11",
+      "first_seen": "2026-12-11T23:11:37.702437+00:00",
+      "last_seen": "2026-12-11T23:11:37.702437+00:00",
+      "text_excerpt": "Implementing regulation - EU - 2026/2739 - EN - EUR-Lex × Skip to main content EUR-Lex Access to European Union law This document is an excerpt from the EUR-Lex website You are here EUROPA EUR-Lex home Implementing regulation - EU - 2026/2739 - EN - EUR-Lex Help Print Menu Quick search Use quotation marks to search for an \"exact phrase\". Append an asterisk ( * ) to a search term to find variations of it (transp * , 32019R * ). Use a question mark ( ? ) instead of a single character in your search term to find variations of it (ca ? e finds case",
+      "categories": [
+        "Sustainability & digital passports"
+      ],
+      "topics": [],
+      "summary": "Official source entry: CELEX:32026R2739: Commission Implementing Regulation (EU) 2026/2739 of 10 December 2026 amending Implementing Regulation (EU) 2024/2746 laying down rules for the application of Council Regulation (EC) No 1217/2009 setting up the Farm Sustainability Data Network and repealing Commission Implementing Regulation (EU) 2015/220. The feed does not explain the legal change.",
+      "business_action": "Open the exact source document; confirm what changed, which products and economic operators are affected, and the effective date before taking compliance action.",
+      "verification": "Document retrieved — human review required",
+      "review_status": "Needs review",
+      "notes": "",
+      "source_name": "EUR-Lex — Official Journal L acts"
+    },
+    {
+      "id": "763eb27fed458262cc35c84b",
+      "source_id": 1,
+      "title": "CELEX:32026H2698: Commission Recommendation (EU) 2026/2698 of 8 December 2026 on the monitoring of mineral oil hydrocarbons in food",
+      "country": "European Union",
+      "document_url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026H2698",
+      "evidence_url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026H2698",
+      "legal_reference": "CELEX:32026H2698",
+      "published_at": "2026-12-09",
+      "first_seen": "2026-12-11T23:12:07.018611+00:00",
+      "last_seen": "2026-12-11T23:12:07.018611+00:00",
+      "text_excerpt": "EUR-Lex - 32026H2698 - EN - EUR-Lex × Skip to main content EUR-Lex Access to European Union law This document is an excerpt from the EUR-Lex website You are here EUROPA EUR-Lex home EUR-Lex - 32026H2698 - EN Help Print Menu Quick search Use quotation marks to search for an \"exact phrase\". Append an asterisk ( * ) to a search term to find variations of it (transp * , 32019R * ). Use a question mark ( ? ) instead of a single character in your search term to find variations of it (ca ? e finds case, cane, care). Search tips Need more search option",
+      "categories": [
+        "Chemicals & materials"
+      ],
+      "topics": [
+        "Chemical restrictions"
+      ],
+      "summary": "Official source entry: CELEX:32026H2698: Commission Recommendation (EU) 2026/2698 of 8 December 2026 on the monitoring of mineral oil hydrocarbons in food. The feed does not explain the legal change.",
+      "business_action": "Open the exact source document; confirm what changed, which products and economic operators are affected, and the effective date before taking compliance action.",
+      "verification": "Document retrieved — human review required",
+      "review_status": "Needs review",
+      "notes": "",
+      "source_name": "EUR-Lex — Official Journal L acts"
+    },
     {
       "id": "eabba1d82eedd3e3709d43da",
       "source_id": 1,
@@ -460,7 +508,7 @@
     {
       "id": 3,
       "source_id": 2,
-      "scanned_at": "2026-12-10T22:18:48.058744+00:00",
+      "scanned_at": "2026-12-11T23:12:50.354766+00:00",
       "result": "ok",
       "items": 0,
       "error": "",
@@ -469,7 +517,7 @@
     {
       "id": 2,
       "source_id": 3,
-      "scanned_at": "2026-12-10T22:18:47.976176+00:00",
+      "scanned_at": "2026-12-11T23:12:50.251307+00:00",
       "result": "failed",
       "items": 0,
       "error": "HTTPSConnectionPool(host='www.gesetze-im-internet.de', port=443): Max retries exceeded with url: /aktuDienst-rss-feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gesetze-im-internet.",
@@ -478,7 +526,7 @@
     {
       "id": 1,
       "source_id": 1,
-      "scanned_at": "2026-12-10T22:18:30.681021+00:00",
+      "scanned_at": "2026-12-11T23:12:33.631184+00:00",
       "result": "ok",
       "items": 2,
       "error": "",
