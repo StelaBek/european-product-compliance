@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T21:56:44.339016+00:00",
+  "generated_at": "2026-12-13T21:15:31.738047+00:00",
   "sources": [
     {
       "id": 1,
@@ -10,8 +10,8 @@
       "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=165",
       "official_domain": "eur-lex.europa.eu",
       "enabled": 1,
-      "checked_at": "2026-12-12T21:56:26.602948+00:00",
-      "last_ok_at": "2026-12-12T21:56:26.602948+00:00",
+      "checked_at": "2026-12-13T21:14:51.959951+00:00",
+      "last_ok_at": "2026-12-13T21:14:51.959951+00:00",
       "last_error": "",
       "last_items": 2
     },
@@ -23,9 +23,9 @@
       "url": "https://www.gesetze-im-internet.de/aktuDienst-rss-feed.xml",
       "official_domain": "gesetze-im-internet.de",
       "enabled": 1,
-      "checked_at": "2026-12-12T21:56:44.087221+00:00",
-      "last_ok_at": "2026-12-04T14:53:10.466498+00:00",
-      "last_error": "HTTPSConnectionPool(host='www.gesetze-im-internet.de', port=443): Max retries exceeded with url: /aktuDienst-rss-feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gesetze-im-internet.",
+      "checked_at": "2026-12-13T21:15:31.682118+00:00",
+      "last_ok_at": "2026-12-13T21:15:31.682118+00:00",
+      "last_error": "",
       "last_items": 0
     },
     {
@@ -36,8 +36,8 @@
       "url": "https://www.legislation.gov.uk/new/data.feed",
       "official_domain": "legislation.gov.uk",
       "enabled": 1,
-      "checked_at": "2026-12-12T21:56:44.336470+00:00",
-      "last_ok_at": "2026-12-12T21:56:44.336470+00:00",
+      "checked_at": "2026-12-13T21:15:31.735955+00:00",
+      "last_ok_at": "2026-12-13T21:15:31.735955+00:00",
       "last_error": "",
       "last_items": 0
     }
@@ -53,7 +53,7 @@
       "legal_reference": "CELEX:32026R2739",
       "published_at": "2026-12-11",
       "first_seen": "2026-12-11T23:11:37.702437+00:00",
-      "last_seen": "2026-12-12T21:55:34.109901+00:00",
+      "last_seen": "2026-12-13T21:14:03.214252+00:00",
       "text_excerpt": "Implementing regulation - EU - 2026/2739 - EN - EUR-Lex × Skip to main content EUR-Lex Access to European Union law This document is an excerpt from the EUR-Lex website You are here EUROPA EUR-Lex home Implementing regulation - EU - 2026/2739 - EN - EUR-Lex Help Print Menu Quick search Use quotation marks to search for an \"exact phrase\". Append an asterisk ( * ) to a search term to find variations of it (transp * , 32019R * ). Use a question mark ( ? ) instead of a single character in your search term to find variations of it (ca ? e finds case",
       "categories": [
         "Sustainability & digital passports"
@@ -76,7 +76,7 @@
       "legal_reference": "CELEX:32026H2698",
       "published_at": "2026-12-09",
       "first_seen": "2026-12-11T23:12:07.018611+00:00",
-      "last_seen": "2026-12-12T21:55:55.381760+00:00",
+      "last_seen": "2026-12-13T21:14:23.210457+00:00",
       "text_excerpt": "EUR-Lex - 32026H2698 - EN - EUR-Lex × Skip to main content EUR-Lex Access to European Union law This document is an excerpt from the EUR-Lex website You are here EUROPA EUR-Lex home EUR-Lex - 32026H2698 - EN Help Print Menu Quick search Use quotation marks to search for an \"exact phrase\". Append an asterisk ( * ) to a search term to find variations of it (transp * , 32019R * ). Use a question mark ( ? ) instead of a single character in your search term to find variations of it (ca ? e finds case, cane, care). Search tips Need more search option",
       "categories": [
         "Chemicals & materials"
@@ -508,7 +508,7 @@
     {
       "id": 3,
       "source_id": 2,
-      "scanned_at": "2026-12-12T21:56:44.336470+00:00",
+      "scanned_at": "2026-12-13T21:15:31.735955+00:00",
       "result": "ok",
       "items": 0,
       "error": "",
@@ -517,16 +517,16 @@
     {
       "id": 2,
       "source_id": 3,
-      "scanned_at": "2026-12-12T21:56:44.087221+00:00",
-      "result": "failed",
+      "scanned_at": "2026-12-13T21:15:31.682118+00:00",
+      "result": "ok",
       "items": 0,
-      "error": "HTTPSConnectionPool(host='www.gesetze-im-internet.de', port=443): Max retries exceeded with url: /aktuDienst-rss-feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gesetze-im-internet.",
+      "error": "",
       "source_name": "Germany — Federal legislation updates"
     },
     {
       "id": 1,
       "source_id": 1,
-      "scanned_at": "2026-12-12T21:56:26.602948+00:00",
+      "scanned_at": "2026-12-13T21:14:51.959951+00:00",
       "result": "ok",
       "items": 2,
       "error": "",
