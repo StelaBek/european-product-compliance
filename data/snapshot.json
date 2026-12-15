@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T21:15:31.738047+00:00",
+  "generated_at": "2026-12-15T01:15:45.155460+00:00",
   "sources": [
     {
       "id": 1,
@@ -10,10 +10,10 @@
       "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=165",
       "official_domain": "eur-lex.europa.eu",
       "enabled": 1,
-      "checked_at": "2026-12-13T21:14:51.959951+00:00",
-      "last_ok_at": "2026-12-13T21:14:51.959951+00:00",
+      "checked_at": "2026-12-15T01:15:28.076057+00:00",
+      "last_ok_at": "2026-12-15T01:15:28.076057+00:00",
       "last_error": "",
-      "last_items": 2
+      "last_items": 3
     },
     {
       "id": 3,
@@ -23,9 +23,9 @@
       "url": "https://www.gesetze-im-internet.de/aktuDienst-rss-feed.xml",
       "official_domain": "gesetze-im-internet.de",
       "enabled": 1,
-      "checked_at": "2026-12-13T21:15:31.682118+00:00",
+      "checked_at": "2026-12-15T01:15:45.048412+00:00",
       "last_ok_at": "2026-12-13T21:15:31.682118+00:00",
-      "last_error": "",
+      "last_error": "HTTPSConnectionPool(host='www.gesetze-im-internet.de', port=443): Max retries exceeded with url: /aktuDienst-rss-feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gesetze-im-internet.",
       "last_items": 0
     },
     {
@@ -36,13 +36,63 @@
       "url": "https://www.legislation.gov.uk/new/data.feed",
       "official_domain": "legislation.gov.uk",
       "enabled": 1,
-      "checked_at": "2026-12-13T21:15:31.735955+00:00",
-      "last_ok_at": "2026-12-13T21:15:31.735955+00:00",
+      "checked_at": "2026-12-15T01:15:45.151695+00:00",
+      "last_ok_at": "2026-12-15T01:15:45.151695+00:00",
       "last_error": "",
       "last_items": 0
     }
   ],
   "findings": [
+    {
+      "id": "cba4b402e01abc13a0b0491c",
+      "source_id": 1,
+      "title": "CELEX:32026R2709: Commission Implementing Regulation (EU) 2026/2709 of 11 December 2026 approving the active substance Trichoderma harzianum T78 as a low-risk active substance in accordance with Regulation (EC) No 1107/2009 of the European Parliament and of the Council, and amending Commission Implementing Regulation (EU) No 540/2011",
+      "country": "European Union",
+      "document_url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2709",
+      "evidence_url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2709",
+      "legal_reference": "CELEX:32026R2709",
+      "published_at": "2026-12-14",
+      "first_seen": "2026-12-15T01:15:26.170702+00:00",
+      "last_seen": "2026-12-15T01:15:26.170702+00:00",
+      "text_excerpt": "The official feed supplied a title but no explanatory text.",
+      "categories": [
+        "Chemicals & materials"
+      ],
+      "topics": [],
+      "summary": "Official source entry: CELEX:32026R2709: Commission Implementing Regulation (EU) 2026/2709 of 11 December 2026 approving the active substance Trichoderma harzianum T78 as a low-risk active substance in accordance with Regulation (EC) No 1107/2009 of the European Parliament and of the Council, and amending Commission Implementing Regulation (EU) No 540/2011. The feed does not explain the legal change.",
+      "business_action": "Open the exact source document; confirm what changed, which products and economic operators are affected, and the effective date before taking compliance action.",
+      "verification": "Retrieval incomplete — human review required",
+      "review_status": "Needs review",
+      "notes": "",
+      "source_name": "EUR-Lex — Official Journal L acts"
+    },
+    {
+      "id": "c7091ee5a2a16dd418a1ba03",
+      "source_id": 1,
+      "title": "CELEX:32026D2716: Commission Implementing Decision (EU) 2026/2716 of 11 December 2026 amending Implementing Decision (EU) 2023/740 as regards harmonised standards for mechanical and physical properties, flammability, chemical toys (sets) other than experimental sets, finger paints, activity toys for domestic use, trampolines for domestic use and microbiological safety of toys containing accessible aqueous media",
+      "country": "European Union",
+      "document_url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2716",
+      "evidence_url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2716",
+      "legal_reference": "CELEX:32026D2716",
+      "published_at": "2026-12-14",
+      "first_seen": "2026-12-15T01:15:26.351865+00:00",
+      "last_seen": "2026-12-15T01:15:26.351865+00:00",
+      "text_excerpt": "The official feed supplied a title but no explanatory text.",
+      "categories": [
+        "Furniture & upholstery",
+        "Chemicals & materials"
+      ],
+      "topics": [
+        "Testing & standards",
+        "Chemical restrictions"
+      ],
+      "summary": "Official source entry: CELEX:32026D2716: Commission Implementing Decision (EU) 2026/2716 of 11 December 2026 amending Implementing Decision (EU) 2023/740 as regards harmonised standards for mechanical and physical properties, flammability, chemical toys (sets) other than experimental sets, finger paints, activity toys for domestic use, trampolines for domestic use and microbiological safety of toys containing accessible aqueous media. The feed does not explain the legal change.",
+      "business_action": "Open the exact source document; confirm what changed, which products and economic operators are affected, and the effective date before taking compliance action.",
+      "verification": "Retrieval incomplete — human review required",
+      "review_status": "Needs review",
+      "notes": "",
+      "source_name": "EUR-Lex — Official Journal L acts"
+    },
     {
       "id": "8e40a4aaaad9348df3542b1d",
       "source_id": 1,
@@ -53,15 +103,15 @@
       "legal_reference": "CELEX:32026R2739",
       "published_at": "2026-12-11",
       "first_seen": "2026-12-11T23:11:37.702437+00:00",
-      "last_seen": "2026-12-13T21:14:03.214252+00:00",
-      "text_excerpt": "Implementing regulation - EU - 2026/2739 - EN - EUR-Lex × Skip to main content EUR-Lex Access to European Union law This document is an excerpt from the EUR-Lex website You are here EUROPA EUR-Lex home Implementing regulation - EU - 2026/2739 - EN - EUR-Lex Help Print Menu Quick search Use quotation marks to search for an \"exact phrase\". Append an asterisk ( * ) to a search term to find variations of it (transp * , 32019R * ). Use a question mark ( ? ) instead of a single character in your search term to find variations of it (ca ? e finds case",
+      "last_seen": "2026-12-15T01:15:27.052897+00:00",
+      "text_excerpt": "The official feed supplied a title but no explanatory text.",
       "categories": [
         "Sustainability & digital passports"
       ],
       "topics": [],
       "summary": "Official source entry: CELEX:32026R2739: Commission Implementing Regulation (EU) 2026/2739 of 10 December 2026 amending Implementing Regulation (EU) 2024/2746 laying down rules for the application of Council Regulation (EC) No 1217/2009 setting up the Farm Sustainability Data Network and repealing Commission Implementing Regulation (EU) 2015/220. The feed does not explain the legal change.",
       "business_action": "Open the exact source document; confirm what changed, which products and economic operators are affected, and the effective date before taking compliance action.",
-      "verification": "Document retrieved — human review required",
+      "verification": "Retrieval incomplete — human review required",
       "review_status": "Needs review",
       "notes": "",
       "source_name": "EUR-Lex — Official Journal L acts"
@@ -508,7 +558,7 @@
     {
       "id": 3,
       "source_id": 2,
-      "scanned_at": "2026-12-13T21:15:31.735955+00:00",
+      "scanned_at": "2026-12-15T01:15:45.151695+00:00",
       "result": "ok",
       "items": 0,
       "error": "",
@@ -517,18 +567,18 @@
     {
       "id": 2,
       "source_id": 3,
-      "scanned_at": "2026-12-13T21:15:31.682118+00:00",
-      "result": "ok",
+      "scanned_at": "2026-12-15T01:15:45.048412+00:00",
+      "result": "failed",
       "items": 0,
-      "error": "",
+      "error": "HTTPSConnectionPool(host='www.gesetze-im-internet.de', port=443): Max retries exceeded with url: /aktuDienst-rss-feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gesetze-im-internet.",
       "source_name": "Germany — Federal legislation updates"
     },
     {
       "id": 1,
       "source_id": 1,
-      "scanned_at": "2026-12-13T21:14:51.959951+00:00",
+      "scanned_at": "2026-12-15T01:15:28.076057+00:00",
       "result": "ok",
-      "items": 2,
+      "items": 3,
       "error": "",
       "source_name": "EUR-Lex — Official Journal L acts"
     }
