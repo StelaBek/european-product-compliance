@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T01:15:45.155460+00:00",
+  "generated_at": "2026-12-16T02:09:30.148340+00:00",
   "sources": [
     {
       "id": 1,
@@ -10,8 +10,8 @@
       "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=165",
       "official_domain": "eur-lex.europa.eu",
       "enabled": 1,
-      "checked_at": "2026-12-15T01:15:28.076057+00:00",
-      "last_ok_at": "2026-12-15T01:15:28.076057+00:00",
+      "checked_at": "2026-12-16T02:09:13.600157+00:00",
+      "last_ok_at": "2026-12-16T02:09:13.600157+00:00",
       "last_error": "",
       "last_items": 3
     },
@@ -23,7 +23,7 @@
       "url": "https://www.gesetze-im-internet.de/aktuDienst-rss-feed.xml",
       "official_domain": "gesetze-im-internet.de",
       "enabled": 1,
-      "checked_at": "2026-12-15T01:15:45.048412+00:00",
+      "checked_at": "2026-12-16T02:09:29.970396+00:00",
       "last_ok_at": "2026-12-13T21:15:31.682118+00:00",
       "last_error": "HTTPSConnectionPool(host='www.gesetze-im-internet.de', port=443): Max retries exceeded with url: /aktuDienst-rss-feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gesetze-im-internet.",
       "last_items": 0
@@ -36,13 +36,38 @@
       "url": "https://www.legislation.gov.uk/new/data.feed",
       "official_domain": "legislation.gov.uk",
       "enabled": 1,
-      "checked_at": "2026-12-15T01:15:45.151695+00:00",
-      "last_ok_at": "2026-12-15T01:15:45.151695+00:00",
+      "checked_at": "2026-12-16T02:09:30.146040+00:00",
+      "last_ok_at": "2026-12-16T02:09:30.146040+00:00",
       "last_error": "",
       "last_items": 0
     }
   ],
   "findings": [
+    {
+      "id": "4058d85ac97125a1a5676c48",
+      "source_id": 1,
+      "title": "CELEX:32026D2710: Commission Implementing Decision (EU) 2026/2710 of 11 December 2026 amending Implementing Decision (EU) 2022/1954 as regards harmonised standard on Small craft – Electrical systems used for electrical propulsion",
+      "country": "European Union",
+      "document_url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2710",
+      "evidence_url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2710",
+      "legal_reference": "CELEX:32026D2710",
+      "published_at": "2026-12-15",
+      "first_seen": "2026-12-16T02:09:11.987010+00:00",
+      "last_seen": "2026-12-16T02:09:11.987010+00:00",
+      "text_excerpt": "The official feed supplied a title but no explanatory text.",
+      "categories": [
+        "Electrical & lighting"
+      ],
+      "topics": [
+        "Testing & standards"
+      ],
+      "summary": "Official source entry: CELEX:32026D2710: Commission Implementing Decision (EU) 2026/2710 of 11 December 2026 amending Implementing Decision (EU) 2022/1954 as regards harmonised standard on Small craft – Electrical systems used for electrical propulsion. The feed does not explain the legal change.",
+      "business_action": "Open the exact source document; confirm what changed, which products and economic operators are affected, and the effective date before taking compliance action.",
+      "verification": "Retrieval incomplete — human review required",
+      "review_status": "Needs review",
+      "notes": "",
+      "source_name": "EUR-Lex — Official Journal L acts"
+    },
     {
       "id": "cba4b402e01abc13a0b0491c",
       "source_id": 1,
@@ -53,7 +78,7 @@
       "legal_reference": "CELEX:32026R2709",
       "published_at": "2026-12-14",
       "first_seen": "2026-12-15T01:15:26.170702+00:00",
-      "last_seen": "2026-12-15T01:15:26.170702+00:00",
+      "last_seen": "2026-12-16T02:09:13.359598+00:00",
       "text_excerpt": "The official feed supplied a title but no explanatory text.",
       "categories": [
         "Chemicals & materials"
@@ -76,7 +101,7 @@
       "legal_reference": "CELEX:32026D2716",
       "published_at": "2026-12-14",
       "first_seen": "2026-12-15T01:15:26.351865+00:00",
-      "last_seen": "2026-12-15T01:15:26.351865+00:00",
+      "last_seen": "2026-12-16T02:09:13.419558+00:00",
       "text_excerpt": "The official feed supplied a title but no explanatory text.",
       "categories": [
         "Furniture & upholstery",
@@ -558,7 +583,7 @@
     {
       "id": 3,
       "source_id": 2,
-      "scanned_at": "2026-12-15T01:15:45.151695+00:00",
+      "scanned_at": "2026-12-16T02:09:30.146040+00:00",
       "result": "ok",
       "items": 0,
       "error": "",
@@ -567,7 +592,7 @@
     {
       "id": 2,
       "source_id": 3,
-      "scanned_at": "2026-12-15T01:15:45.048412+00:00",
+      "scanned_at": "2026-12-16T02:09:29.970396+00:00",
       "result": "failed",
       "items": 0,
       "error": "HTTPSConnectionPool(host='www.gesetze-im-internet.de', port=443): Max retries exceeded with url: /aktuDienst-rss-feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gesetze-im-internet.",
@@ -576,7 +601,7 @@
     {
       "id": 1,
       "source_id": 1,
-      "scanned_at": "2026-12-15T01:15:28.076057+00:00",
+      "scanned_at": "2026-12-16T02:09:13.600157+00:00",
       "result": "ok",
       "items": 3,
       "error": "",
