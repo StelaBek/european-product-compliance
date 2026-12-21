@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T11:54:29.462716+00:00",
+  "generated_at": "2026-12-21T14:48:35.677731+00:00",
   "sources": [
     {
       "id": 1,
@@ -10,8 +10,8 @@
       "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=165",
       "official_domain": "eur-lex.europa.eu",
       "enabled": 1,
-      "checked_at": "2026-12-20T11:54:12.218348+00:00",
-      "last_ok_at": "2026-12-20T11:54:12.218348+00:00",
+      "checked_at": "2026-12-21T14:48:18.435152+00:00",
+      "last_ok_at": "2026-12-21T14:48:18.435152+00:00",
       "last_error": "",
       "last_items": 1
     },
@@ -23,7 +23,7 @@
       "url": "https://www.gesetze-im-internet.de/aktuDienst-rss-feed.xml",
       "official_domain": "gesetze-im-internet.de",
       "enabled": 1,
-      "checked_at": "2026-12-20T11:54:29.298187+00:00",
+      "checked_at": "2026-12-21T14:48:35.188601+00:00",
       "last_ok_at": "2026-12-19T11:47:34.837105+00:00",
       "last_error": "HTTPSConnectionPool(host='www.gesetze-im-internet.de', port=443): Max retries exceeded with url: /aktuDienst-rss-feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gesetze-im-internet.",
       "last_items": 0
@@ -36,8 +36,8 @@
       "url": "https://www.legislation.gov.uk/new/data.feed",
       "official_domain": "legislation.gov.uk",
       "enabled": 1,
-      "checked_at": "2026-12-20T11:54:29.458956+00:00",
-      "last_ok_at": "2026-12-20T11:54:29.458956+00:00",
+      "checked_at": "2026-12-21T14:48:35.388672+00:00",
+      "last_ok_at": "2026-12-21T14:48:35.388672+00:00",
       "last_error": "",
       "last_items": 0
     }
@@ -53,7 +53,7 @@
       "legal_reference": "CELEX:32026R2795",
       "published_at": "2026-12-17",
       "first_seen": "2026-12-17T12:45:45.371558+00:00",
-      "last_seen": "2026-12-20T11:54:10.366306+00:00",
+      "last_seen": "2026-12-21T14:48:17.887525+00:00",
       "text_excerpt": "The official feed supplied a title but no explanatory text.",
       "categories": [
         "Chemicals & materials"
@@ -606,7 +606,7 @@
     {
       "id": 3,
       "source_id": 2,
-      "scanned_at": "2026-12-20T11:54:29.458956+00:00",
+      "scanned_at": "2026-12-21T14:48:35.388672+00:00",
       "result": "ok",
       "items": 0,
       "error": "",
@@ -615,7 +615,7 @@
     {
       "id": 2,
       "source_id": 3,
-      "scanned_at": "2026-12-20T11:54:29.298187+00:00",
+      "scanned_at": "2026-12-21T14:48:35.188601+00:00",
       "result": "failed",
       "items": 0,
       "error": "HTTPSConnectionPool(host='www.gesetze-im-internet.de', port=443): Max retries exceeded with url: /aktuDienst-rss-feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gesetze-im-internet.",
@@ -624,7 +624,7 @@
     {
       "id": 1,
       "source_id": 1,
-      "scanned_at": "2026-12-20T11:54:12.218348+00:00",
+      "scanned_at": "2026-12-21T14:48:18.435152+00:00",
       "result": "ok",
       "items": 1,
       "error": "",
