@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T13:48:22.620879+00:00",
+  "generated_at": "2026-12-23T13:29:56.037825+00:00",
   "sources": [
     {
       "id": 1,
@@ -10,8 +10,8 @@
       "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=165",
       "official_domain": "eur-lex.europa.eu",
       "enabled": 1,
-      "checked_at": "2026-12-22T13:48:05.394173+00:00",
-      "last_ok_at": "2026-12-22T13:48:05.394173+00:00",
+      "checked_at": "2026-12-23T13:29:39.146054+00:00",
+      "last_ok_at": "2026-12-23T13:29:39.146054+00:00",
       "last_error": "",
       "last_items": 2
     },
@@ -23,7 +23,7 @@
       "url": "https://www.gesetze-im-internet.de/aktuDienst-rss-feed.xml",
       "official_domain": "gesetze-im-internet.de",
       "enabled": 1,
-      "checked_at": "2026-12-22T13:48:22.514935+00:00",
+      "checked_at": "2026-12-23T13:29:55.928584+00:00",
       "last_ok_at": "2026-12-19T11:47:34.837105+00:00",
       "last_error": "HTTPSConnectionPool(host='www.gesetze-im-internet.de', port=443): Max retries exceeded with url: /aktuDienst-rss-feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gesetze-im-internet.",
       "last_items": 0
@@ -36,13 +36,38 @@
       "url": "https://www.legislation.gov.uk/new/data.feed",
       "official_domain": "legislation.gov.uk",
       "enabled": 1,
-      "checked_at": "2026-12-22T13:48:22.617573+00:00",
-      "last_ok_at": "2026-12-22T13:48:22.617573+00:00",
+      "checked_at": "2026-12-23T13:29:56.035747+00:00",
+      "last_ok_at": "2026-12-23T13:29:56.035747+00:00",
       "last_error": "",
       "last_items": 0
     }
   ],
   "findings": [
+    {
+      "id": "66c501084a14a4665c843b56",
+      "source_id": 1,
+      "title": "CELEX:32026R2859: Regulation (EU) 2026/2859 of the European Parliament and of the Council of 18 December 2026 suspending the application of the rules on the appointment of an authorised representative for the extended producer responsibility for packaging and packaging waste under Regulation (EU) 2025/40 (Text with EEA relevance)",
+      "country": "European Union",
+      "document_url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2859",
+      "evidence_url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2859",
+      "legal_reference": "CELEX:32026R2859",
+      "published_at": "2026-12-23",
+      "first_seen": "2026-12-23T13:29:36.267148+00:00",
+      "last_seen": "2026-12-23T13:29:36.267148+00:00",
+      "text_excerpt": "The official feed supplied a title but no explanatory text.",
+      "categories": [
+        "Packaging & EPR"
+      ],
+      "topics": [
+        "EPR & waste"
+      ],
+      "summary": "Official source entry: CELEX:32026R2859: Regulation (EU) 2026/2859 of the European Parliament and of the Council of 18 December 2026 suspending the application of the rules on the appointment of an authorised representative for the extended producer responsibility for packaging and packaging waste under Regulation (EU) 2025/40 (Text with EEA relevance). The feed does not explain the legal change.",
+      "business_action": "Open the exact source document; confirm what changed, which products and economic operators are affected, and the effective date before taking compliance action.",
+      "verification": "Retrieval incomplete — human review required",
+      "review_status": "Needs review",
+      "notes": "",
+      "source_name": "EUR-Lex — Official Journal L acts"
+    },
     {
       "id": "06fb1316b1382cfc6e3e94c4",
       "source_id": 1,
@@ -53,7 +78,7 @@
       "legal_reference": "CELEX:22026D2860",
       "published_at": "2026-12-22",
       "first_seen": "2026-12-22T13:48:02.712727+00:00",
-      "last_seen": "2026-12-22T13:48:02.712727+00:00",
+      "last_seen": "2026-12-23T13:29:37.049923+00:00",
       "text_excerpt": "The official feed supplied a title but no explanatory text.",
       "categories": [
         "Batteries & energy"
@@ -629,7 +654,7 @@
     {
       "id": 3,
       "source_id": 2,
-      "scanned_at": "2026-12-22T13:48:22.617573+00:00",
+      "scanned_at": "2026-12-23T13:29:56.035747+00:00",
       "result": "ok",
       "items": 0,
       "error": "",
@@ -638,7 +663,7 @@
     {
       "id": 2,
       "source_id": 3,
-      "scanned_at": "2026-12-22T13:48:22.514935+00:00",
+      "scanned_at": "2026-12-23T13:29:55.928584+00:00",
       "result": "failed",
       "items": 0,
       "error": "HTTPSConnectionPool(host='www.gesetze-im-internet.de', port=443): Max retries exceeded with url: /aktuDienst-rss-feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gesetze-im-internet.",
@@ -647,7 +672,7 @@
     {
       "id": 1,
       "source_id": 1,
-      "scanned_at": "2026-12-22T13:48:05.394173+00:00",
+      "scanned_at": "2026-12-23T13:29:39.146054+00:00",
       "result": "ok",
       "items": 2,
       "error": "",
