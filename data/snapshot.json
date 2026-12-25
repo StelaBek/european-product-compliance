@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T13:38:09.924446+00:00",
+  "generated_at": "2026-12-25T13:29:43.684404+00:00",
   "sources": [
     {
       "id": 1,
@@ -10,8 +10,8 @@
       "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=165",
       "official_domain": "eur-lex.europa.eu",
       "enabled": 1,
-      "checked_at": "2026-12-24T13:37:30.943495+00:00",
-      "last_ok_at": "2026-12-24T13:37:30.943495+00:00",
+      "checked_at": "2026-12-25T13:29:05.656090+00:00",
+      "last_ok_at": "2026-12-25T13:29:05.656090+00:00",
       "last_error": "",
       "last_items": 2
     },
@@ -23,8 +23,8 @@
       "url": "https://www.gesetze-im-internet.de/aktuDienst-rss-feed.xml",
       "official_domain": "gesetze-im-internet.de",
       "enabled": 1,
-      "checked_at": "2026-12-24T13:38:09.868436+00:00",
-      "last_ok_at": "2026-12-24T13:38:09.868436+00:00",
+      "checked_at": "2026-12-25T13:29:43.490937+00:00",
+      "last_ok_at": "2026-12-25T13:29:43.490937+00:00",
       "last_error": "",
       "last_items": 0
     },
@@ -36,8 +36,8 @@
       "url": "https://www.legislation.gov.uk/new/data.feed",
       "official_domain": "legislation.gov.uk",
       "enabled": 1,
-      "checked_at": "2026-12-24T13:38:09.922533+00:00",
-      "last_ok_at": "2026-12-24T13:38:09.922533+00:00",
+      "checked_at": "2026-12-25T13:29:43.682046+00:00",
+      "last_ok_at": "2026-12-25T13:29:43.682046+00:00",
       "last_error": "",
       "last_items": 0
     }
@@ -53,8 +53,8 @@
       "legal_reference": "CELEX:32026R2859",
       "published_at": "2026-12-23",
       "first_seen": "2026-12-23T13:29:36.267148+00:00",
-      "last_seen": "2026-12-24T13:37:29.741294+00:00",
-      "text_excerpt": "The official feed supplied a title but no explanatory text.",
+      "last_seen": "2026-12-25T13:28:42.794863+00:00",
+      "text_excerpt": "Regulation - 2026/2859 - EN - EUR-Lex × Skip to main content EUR-Lex Access to European Union law This document is an excerpt from the EUR-Lex website You are here EUROPA EUR-Lex home Regulation - 2026/2859 - EN - EUR-Lex Help Print Menu Quick search Use quotation marks to search for an \"exact phrase\". Append an asterisk ( * ) to a search term to find variations of it (transp * , 32019R * ). Use a question mark ( ? ) instead of a single character in your search term to find variations of it (ca ? e finds case, cane, care). Search tips Need more",
       "categories": [
         "Packaging & EPR"
       ],
@@ -63,7 +63,7 @@
       ],
       "summary": "Official source entry: CELEX:32026R2859: Regulation (EU) 2026/2859 of the European Parliament and of the Council of 18 December 2026 suspending the application of the rules on the appointment of an authorised representative for the extended producer responsibility for packaging and packaging waste under Regulation (EU) 2025/40 (Text with EEA relevance). The feed does not explain the legal change.",
       "business_action": "Open the exact source document; confirm what changed, which products and economic operators are affected, and the effective date before taking compliance action.",
-      "verification": "Retrieval incomplete — human review required",
+      "verification": "Document retrieved — human review required",
       "review_status": "Needs review",
       "notes": "",
       "source_name": "EUR-Lex — Official Journal L acts"
@@ -78,15 +78,15 @@
       "legal_reference": "CELEX:22026D2860",
       "published_at": "2026-12-22",
       "first_seen": "2026-12-22T13:48:02.712727+00:00",
-      "last_seen": "2026-12-24T13:37:29.923899+00:00",
-      "text_excerpt": "The official feed supplied a title but no explanatory text.",
+      "last_seen": "2026-12-25T13:28:47.291305+00:00",
+      "text_excerpt": "EUR-Lex - 22026D2860 - EN - EUR-Lex × Skip to main content EUR-Lex Access to European Union law This document is an excerpt from the EUR-Lex website You are here EUROPA EUR-Lex home EUR-Lex - 22026D2860 - EN Help Print Menu Quick search Use quotation marks to search for an \"exact phrase\". Append an asterisk ( * ) to a search term to find variations of it (transp * , 32019R * ). Use a question mark ( ? ) instead of a single character in your search term to find variations of it (ca ? e finds case, cane, care). Search tips Need more search option",
       "categories": [
         "Batteries & energy"
       ],
       "topics": [],
       "summary": "Official source entry: CELEX:22026D2860: Decision No 2/2026 of the Partnership Council established by the Trade and Cooperation Agreement between the European Union and the European Atomic Energy Community, of the one part, and the United Kingdom of Great Britain and Northern Ireland, of the other part of 21 December 2026 on the application of accounting segregation to batteries for electrified vehicles and battery cells, battery modules and battery packs, and their main components, and on origin documents [2026/2860]. The feed does not explain the legal change.",
       "business_action": "Open the exact source document; confirm what changed, which products and economic operators are affected, and the effective date before taking compliance action.",
-      "verification": "Retrieval incomplete — human review required",
+      "verification": "Document retrieved — human review required",
       "review_status": "Needs review",
       "notes": "",
       "source_name": "EUR-Lex — Official Journal L acts"
@@ -654,7 +654,7 @@
     {
       "id": 3,
       "source_id": 2,
-      "scanned_at": "2026-12-24T13:38:09.922533+00:00",
+      "scanned_at": "2026-12-25T13:29:43.682046+00:00",
       "result": "ok",
       "items": 0,
       "error": "",
@@ -663,7 +663,7 @@
     {
       "id": 2,
       "source_id": 3,
-      "scanned_at": "2026-12-24T13:38:09.868436+00:00",
+      "scanned_at": "2026-12-25T13:29:43.490937+00:00",
       "result": "ok",
       "items": 0,
       "error": "",
@@ -672,7 +672,7 @@
     {
       "id": 1,
       "source_id": 1,
-      "scanned_at": "2026-12-24T13:37:30.943495+00:00",
+      "scanned_at": "2026-12-25T13:29:05.656090+00:00",
       "result": "ok",
       "items": 2,
       "error": "",
