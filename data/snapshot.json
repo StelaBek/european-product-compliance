@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T13:29:43.684404+00:00",
+  "generated_at": "2026-12-26T12:46:17.833399+00:00",
   "sources": [
     {
       "id": 1,
@@ -10,10 +10,10 @@
       "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=165",
       "official_domain": "eur-lex.europa.eu",
       "enabled": 1,
-      "checked_at": "2026-12-25T13:29:05.656090+00:00",
+      "checked_at": "2026-12-26T12:46:00.399673+00:00",
       "last_ok_at": "2026-12-25T13:29:05.656090+00:00",
-      "last_error": "",
-      "last_items": 2
+      "last_error": "Not valid feed XML",
+      "last_items": 0
     },
     {
       "id": 3,
@@ -23,9 +23,9 @@
       "url": "https://www.gesetze-im-internet.de/aktuDienst-rss-feed.xml",
       "official_domain": "gesetze-im-internet.de",
       "enabled": 1,
-      "checked_at": "2026-12-25T13:29:43.490937+00:00",
+      "checked_at": "2026-12-26T12:46:17.693493+00:00",
       "last_ok_at": "2026-12-25T13:29:43.490937+00:00",
-      "last_error": "",
+      "last_error": "HTTPSConnectionPool(host='www.gesetze-im-internet.de', port=443): Max retries exceeded with url: /aktuDienst-rss-feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gesetze-im-internet.",
       "last_items": 0
     },
     {
@@ -36,8 +36,8 @@
       "url": "https://www.legislation.gov.uk/new/data.feed",
       "official_domain": "legislation.gov.uk",
       "enabled": 1,
-      "checked_at": "2026-12-25T13:29:43.682046+00:00",
-      "last_ok_at": "2026-12-25T13:29:43.682046+00:00",
+      "checked_at": "2026-12-26T12:46:17.830799+00:00",
+      "last_ok_at": "2026-12-26T12:46:17.830799+00:00",
       "last_error": "",
       "last_items": 0
     }
@@ -654,7 +654,7 @@
     {
       "id": 3,
       "source_id": 2,
-      "scanned_at": "2026-12-25T13:29:43.682046+00:00",
+      "scanned_at": "2026-12-26T12:46:17.830799+00:00",
       "result": "ok",
       "items": 0,
       "error": "",
@@ -663,19 +663,19 @@
     {
       "id": 2,
       "source_id": 3,
-      "scanned_at": "2026-12-25T13:29:43.490937+00:00",
-      "result": "ok",
+      "scanned_at": "2026-12-26T12:46:17.693493+00:00",
+      "result": "failed",
       "items": 0,
-      "error": "",
+      "error": "HTTPSConnectionPool(host='www.gesetze-im-internet.de', port=443): Max retries exceeded with url: /aktuDienst-rss-feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gesetze-im-internet.",
       "source_name": "Germany — Federal legislation updates"
     },
     {
       "id": 1,
       "source_id": 1,
-      "scanned_at": "2026-12-25T13:29:05.656090+00:00",
-      "result": "ok",
-      "items": 2,
-      "error": "",
+      "scanned_at": "2026-12-26T12:46:00.399673+00:00",
+      "result": "failed",
+      "items": 0,
+      "error": "Not valid feed XML",
       "source_name": "EUR-Lex — Official Journal L acts"
     }
   ]
