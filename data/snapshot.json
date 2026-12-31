@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T13:58:52.927728+00:00",
+  "generated_at": "2026-12-31T14:14:05.004614+00:00",
   "sources": [
     {
       "id": 1,
@@ -10,8 +10,8 @@
       "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=165",
       "official_domain": "eur-lex.europa.eu",
       "enabled": 1,
-      "checked_at": "2026-12-30T13:58:01.358160+00:00",
-      "last_ok_at": "2026-12-30T13:58:01.358160+00:00",
+      "checked_at": "2026-12-31T14:13:26.690376+00:00",
+      "last_ok_at": "2026-12-31T14:13:26.690376+00:00",
       "last_error": "",
       "last_items": 4
     },
@@ -23,8 +23,8 @@
       "url": "https://www.gesetze-im-internet.de/aktuDienst-rss-feed.xml",
       "official_domain": "gesetze-im-internet.de",
       "enabled": 1,
-      "checked_at": "2026-12-30T13:58:52.803973+00:00",
-      "last_ok_at": "2026-12-30T13:58:52.803973+00:00",
+      "checked_at": "2026-12-31T14:14:04.770860+00:00",
+      "last_ok_at": "2026-12-31T14:14:04.770860+00:00",
       "last_error": "",
       "last_items": 0
     },
@@ -36,13 +36,38 @@
       "url": "https://www.legislation.gov.uk/new/data.feed",
       "official_domain": "legislation.gov.uk",
       "enabled": 1,
-      "checked_at": "2026-12-30T13:58:52.924672+00:00",
-      "last_ok_at": "2026-12-30T13:58:52.924672+00:00",
+      "checked_at": "2026-12-31T14:14:05.002490+00:00",
+      "last_ok_at": "2026-12-31T14:14:05.002490+00:00",
       "last_error": "",
       "last_items": 0
     }
   ],
   "findings": [
+    {
+      "id": "b594f093b66ebf86c787bfd7",
+      "source_id": 1,
+      "title": "OJ:L_202602813: Commission Implementing Decision (EU) 2026/2813 of 16 December 2026 on harmonised standards for machinery drafted in support of Regulation (EU) 2023/1230 of the European Parliament and of the Council",
+      "country": "European Union",
+      "document_url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602813",
+      "evidence_url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602813",
+      "legal_reference": "Decision (EU) 2026/2813",
+      "published_at": "2026-12-31",
+      "first_seen": "2026-12-31T14:13:24.946647+00:00",
+      "last_seen": "2026-12-31T14:13:24.946647+00:00",
+      "text_excerpt": "The official feed supplied a title but no explanatory text.",
+      "categories": [
+        "Machinery & equipment"
+      ],
+      "topics": [
+        "Testing & standards"
+      ],
+      "summary": "Official source entry: OJ:L_202602813: Commission Implementing Decision (EU) 2026/2813 of 16 December 2026 on harmonised standards for machinery drafted in support of Regulation (EU) 2023/1230 of the European Parliament and of the Council. The feed does not explain the legal change.",
+      "business_action": "Open the exact source document; confirm what changed, which products and economic operators are affected, and the effective date before taking compliance action.",
+      "verification": "Retrieval incomplete — human review required",
+      "review_status": "Needs review",
+      "notes": "",
+      "source_name": "EUR-Lex — Official Journal L acts"
+    },
     {
       "id": "7ad3fc1d61aa146f9a5463d7",
       "source_id": 1,
@@ -53,7 +78,7 @@
       "legal_reference": "CELEX:32026D2871",
       "published_at": "2026-12-29",
       "first_seen": "2026-12-29T14:50:17.700409+00:00",
-      "last_seen": "2026-12-30T13:57:59.211974+00:00",
+      "last_seen": "2026-12-31T14:13:25.505949+00:00",
       "text_excerpt": "The official feed supplied a title but no explanatory text.",
       "categories": [
         "Batteries & energy"
@@ -76,7 +101,7 @@
       "legal_reference": "CELEX:32026R2655",
       "published_at": "2026-12-29",
       "first_seen": "2026-12-29T14:50:17.805828+00:00",
-      "last_seen": "2026-12-30T13:57:59.499098+00:00",
+      "last_seen": "2026-12-31T14:13:25.631706+00:00",
       "text_excerpt": "The official feed supplied a title but no explanatory text.",
       "categories": [
         "Chemicals & materials"
@@ -101,7 +126,7 @@
       "legal_reference": "CELEX:32026R2859",
       "published_at": "2026-12-23",
       "first_seen": "2026-12-23T13:29:36.267148+00:00",
-      "last_seen": "2026-12-30T13:58:01.078990+00:00",
+      "last_seen": "2026-12-31T14:13:26.631411+00:00",
       "text_excerpt": "The official feed supplied a title but no explanatory text.",
       "categories": [
         "Packaging & EPR"
@@ -702,7 +727,7 @@
     {
       "id": 3,
       "source_id": 2,
-      "scanned_at": "2026-12-30T13:58:52.924672+00:00",
+      "scanned_at": "2026-12-31T14:14:05.002490+00:00",
       "result": "ok",
       "items": 0,
       "error": "",
@@ -711,7 +736,7 @@
     {
       "id": 2,
       "source_id": 3,
-      "scanned_at": "2026-12-30T13:58:52.803973+00:00",
+      "scanned_at": "2026-12-31T14:14:04.770860+00:00",
       "result": "ok",
       "items": 0,
       "error": "",
@@ -720,7 +745,7 @@
     {
       "id": 1,
       "source_id": 1,
-      "scanned_at": "2026-12-30T13:58:01.358160+00:00",
+      "scanned_at": "2026-12-31T14:13:26.690376+00:00",
       "result": "ok",
       "items": 4,
       "error": "",
